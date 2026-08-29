@@ -36,7 +36,7 @@ docker compose up -d
 ```yaml
 services:
   lox:
-    image: ghcr.io/monkeygonewild/lox:alpha
+    image: ghcr.io/monkeygonewild/lox:latest
     container_name: lox
     restart: unless-stopped
     command: ["ui"]

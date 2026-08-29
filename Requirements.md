@@ -40,7 +40,11 @@ for this kind of work.
 
 ### Docker
 
-Any recent Docker with Compose v2. The image is `ghcr.io/monkeygonewild/lox:alpha`, built for `linux/amd64`.
+Any recent Docker with Compose v2. The image is `ghcr.io/monkeygonewild/lox:latest`, built for `linux/amd64` and
+`linux/arm64`.
+
+Three tags are published: `latest` and a version tag such as `v1.0.0` on each release, and `alpha`, which is
+rebuilt on every push to `main`. Use `latest` unless you want the unreleased branch.
 
 Running without Docker is supported — see [Installation](Installation#without-docker) — and needs Python 3.11+ with
 `sox`, `flac`, `lame` and `mp3val` on PATH. ffmpeg is *not* required: audio processing moved to PyAV, which ships as a
